@@ -1,5 +1,6 @@
 // ==UserScript==
-// @name         Neopets - TVW Auto Volunteer
+// @name         Neopets TVW Auto Volunteer
+// @namespace    GreaseMonkey
 // @author       @willnjohnson
 // @license      MIT
 // @version      1.0.0
